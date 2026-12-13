@@ -1,0 +1,8 @@
+name: "pullup_bar_pad"
+category: "functional"
+process: "fdm"
+material: "TPU"
+status: wip
+bounding_box_mm: [80.0, 60.0, 50.0]
+tags: ["tpu", "pullup-bar", "padding", "door-frame", "spacer"]
+notes: "TPU snap-on padding spacer between a 36 mm pull-up bar and a wooden door frame, with a 25 mm corner clearance notch."

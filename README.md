@@ -47,4 +47,5 @@ exports/               Generated STEP/3MF files (gitignored)
 | Model | Category | Process | Material | Status | Preview |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [calibration_bracket](models/examples/calibration_bracket/) | examples | fdm | PETG | wip | <img src="models/examples/calibration_bracket/previews/overview.png" width="160"> |
+| [pullup_bar_pad](models/functional/pullup_bar_pad/) | functional | fdm | TPU | wip | <img src="models/functional/pullup_bar_pad/previews/overview.png" width="160"> |
 <!-- CATALOG:END -->
