@@ -23,6 +23,8 @@ Before writing any CAD geometry, **read the relevant guidelines in `docs/guideli
    * `resin` → `docs/guidelines/resin_printing_guidelines.md`
    * `cnc` → `docs/guidelines/cnc_machining_guidelines.md`
 
+3. **Look up build123d API details for the pinned version only:** Find the `build123d` version locked in `uv.lock` and check syntax, signatures, defaults, and breaking changes against the official docs for that exact version: `https://build123d.readthedocs.io/en/v<version>/` (for example, `v0.14.0`). When using Context7, pass the same version. Do not use `/en/latest/` or memory for API details, because they can differ from the installed SDK.
+
 Do not mix manufacturing rules across processes unless `spec.yaml` explicitly specifies a hybrid part.
 
 ## 3. Standard Model Workflow
