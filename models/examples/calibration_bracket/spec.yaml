@@ -1,0 +1,8 @@
+name: "calibration_bracket"
+category: "examples"
+process: "fdm"
+material: "PETG"
+status: wip
+bounding_box_mm: [40.0, 30.0, 30.0]
+tags: [example, bracket, m3]
+notes: "L-bracket with M3 clearance holes in base and wall, bottom chamfer, and internal fillet."

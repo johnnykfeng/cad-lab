@@ -1,0 +1,8 @@
+name: "{{name}}"
+category: "{{category}}"
+process: "{{process}}"
+material: "{{material}}"
+status: idea
+bounding_box_mm: [20.0, 20.0, 10.0]
+tags: []
+notes: ""

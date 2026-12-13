@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# CAD export binaries (generated locally into exports/, never committed)
+exports/
+*.stl
+*.step
+*.stp
+*.3mf
+*.brep
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Keep preview renders tracked
+!previews/
+!**/previews/*.png
