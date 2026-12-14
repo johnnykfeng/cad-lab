@@ -121,13 +121,13 @@ The OpenCASCADE (OCCT) kernel is sensitive to feature order.
 
 Every standalone script must include a `__main__` block that validates the geometry and exports standard formats.
 
-* **Validation:** Check `part.is_valid()` before exporting.
-* **Export Formats:** Always export `.step` (for CAD interoperability) and `.stl` (for 3D printing/visualization).
+* **Validation:** Check `part.is_valid` (a property in `build123d >= 0.10`) before exporting.
+* **Export Formats:** The `cad build` / `cad verify` pipeline automatically exports `.step` (for CAD interoperability), `.3mf` (for 3D printing), and a 4-view `.svg` technical drawing (Front, Top, Right, Isometric with outer bounding-box dimensions) into `exports/`.
 
 ```python
 if __name__ == "__main__":
     model = build_bracket()
-    assert model.is_valid(), "Generated geometry is invalid!"
+    assert model.is_valid, "Generated geometry is invalid!"
     export_step(model, "bracket.step")
     export_stl(model, "bracket.stl", tolerance=0.01, angular_tolerance=0.1)
 ```

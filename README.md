@@ -17,7 +17,7 @@ uv sync --all-extras
 | Command | Purpose |
 | :--- | :--- |
 | `uv run cad new <category>/<name> --process <fdm\|resin\|cnc>` | Scaffold a model from `templates/part_template/` |
-| `uv run cad build models/<category>/<name>` | Build, validate, and export STEP + 3MF to `exports/` |
+| `uv run cad build models/<category>/<name>` | Build, validate, and export STEP, 3MF, and SVG technical drawing to `exports/` |
 | `uv run cad verify models/<category>/<name>` | Validate spec, run tests, build, and render `previews/overview.png` |
 | `uv run cad catalog` | Refresh the model catalog below |
 
@@ -38,7 +38,7 @@ src/cadlib/hardware/   Reusable fastener / hardware primitives
 templates/             Scaffold for new models
 models/<cat>/<name>/   spec.yaml, model.py, test_model.py, README.md, previews/
 tests/                 Tests for cadlib itself
-exports/               Generated STEP/3MF files (gitignored)
+exports/               Generated STEP/3MF/SVG technical drawing files (gitignored)
 ```
 
 ## Model catalog

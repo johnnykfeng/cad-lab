@@ -166,7 +166,7 @@ def _load_spec_or_exit(model_dir: Path) -> ModelSpec:
 
 
 def _build_and_export(root: Path, model_dir: Path, spec: ModelSpec):
-    """Build a model, validate it, and export STEP + 3MF.
+    """Build a model, validate it, and export STEP, 3MF, and SVG technical drawing.
 
     Args:
         root: Repository root (exports go to ``root/exports``).
@@ -211,7 +211,7 @@ def new(
 
 @app.command()
 def build(model_dir: Path = typer.Argument(..., help="Path to models/<category>/<name>")) -> None:
-    """Build a model, validate it, and export STEP + 3MF to exports/."""
+    """Build a model, validate it, and export STEP, 3MF, and SVG technical drawing to exports/."""
     root = find_repo_root()
     model_dir = model_dir.resolve()
     spec = _load_spec_or_exit(model_dir)
